@@ -4,7 +4,7 @@ INPUT       = EV_Nova.dat
 OUTPUT      = EV\ Nova.exe
 LDS         = EV_Nova.lds
 
-LDFLAGS    ?= -Wl,--large-address-aware -Wl,--subsystem=windows -Wl,--disable-nxcompat -Wl,--disable-reloc-section -Wl,--enable-stdcall-fixup -static -mcrtdll=msvcrt-os
+LDFLAGS    ?= -Wl,--large-address-aware -Wl,--subsystem=windows -Wl,--disable-nxcompat -Wl,--disable-reloc-section -Wl,--enable-stdcall-fixup -static
 ASFLAGS    ?= -Iinc
 NFLAGS     ?= -Iinc -f elf
 CFLAGS     ?= -Iinc -O2 -march=pentium4 -Wall -masm=intel
@@ -45,7 +45,6 @@ OBJS        = res/res.o \
 			  src/windowed-toggle.o \
 			  src/windows-keys-fix.o \
 			  src/wndproc.o \
-			  src/vsnprintf.o \
 			  src/wine.o
 
 CC          = i686-w64-mingw32-gcc
