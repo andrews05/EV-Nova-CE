@@ -89,6 +89,8 @@ typedef struct NVScrollList {
 // ### Variables ###
 
 extern char g_iniPath[MAX_PATH];
+extern bool g_novaFilesFallback;
+extern bool g_pluginsFallback;
 
 extern int g_nv_argc;
 extern LPSTR *g_nv_argv;
@@ -97,8 +99,10 @@ extern void *g_nv_beep1;
 extern int g_nv_screenWidth;
 extern int g_nv_screenHeight;
 extern HWND g_nv_hwnd;
+extern bool g_nv_playIntroMusic;
 extern bool g_nv_runInAWindow;
 extern bool g_nv_runInAWindowPref;
+extern short g_nv_volume;
 extern bool g_nv_noHyperspaceEffects;
 extern bool g_nv_debugMode;
 extern short g_nv_currentVolume;
@@ -146,11 +150,13 @@ int nv_KeyCheck(short scanCode);
 void nv_ShowAlert(char *message);
 bool nv_ShowPrompt(char *message, char *defaultValue, short selectionRange);
 void nv_ExecuteNCBSetExpression(char *expression);
-bool nv_EvaluteNCBTestExpression(char *expression);
+bool nv_EvaluateNCBTestExpression(char *expression);
 void nv_ConvertMacPathToWin(char *winPath, char *macPath);
 int nv_LoadFilesInFolder(char *folderPath, char *extension, bool log);
 int nv_CountFilesInFolder(char *folderPath, char *extension, bool log);
-void nv_loadStringFromList(char *out, int listID, int entry);
+void nv_LoadStringFromList(char *out, int listID, int entry);
+void nv_CStringFromPString(char *cString, char *pString);
+bool nv_FileExists(LPCSTR filePath);
 LRESULT CALLBACK nv_Wndproc(HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM lParam);
 
 #ifdef __cplusplus

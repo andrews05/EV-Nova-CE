@@ -12,9 +12,6 @@ CLEAR_NOP(0x004B8CB5, 0x004B8CBA);
 LJMP(0x004BD000, _loadStringFromIni);
 void loadStringFromIni(char *out, int listID, int entry) {
     char pString[256];
-    nv_loadStringFromList(pString, listID, entry);
-    if (pString[0] != 0) {
-        memcpy(out, pString+1, pString[0]);
-        out[(int)pString[0]] = 0;
-    }
+    nv_LoadStringFromList(pString, listID, entry);
+    nv_CStringFromPString(out, pString);
 }

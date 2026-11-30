@@ -4,9 +4,11 @@
 // vars
 
 SETCGLOB(0x005912B4, g_nv_weaponTypes);
+SETCGLOB(0x005914D0, g_nv_playIntroMusic);
 SETCGLOB(0x005914D8, g_nv_runInAWindow);
 SETCGLOB(0x005914D9, g_nv_runInAWindowPref);
 SETCGLOB(0x005914E0, g_nv_noHyperspaceEffects);
+SETCGLOB(0x005914E2, g_nv_volume);
 SETCGLOB(0x00591560, g_nv_beep1);
 SETCGLOB(0x00596D1C, g_nv_mainContext);
 SETCGLOB(0x00596D3A, g_nv_debugMode);
@@ -42,7 +44,7 @@ SETCGLOB(0x00870DF8, g_nv_cursor);
 
 SETCGLOB(0x00503F30, OriginalCRTStartup);
 SETCGLOB(0x004D2A80, nv_WinMain);
-SETCGLOB(0x00447F20, nv_EvaluteNCBTestExpression);
+SETCGLOB(0x00447F20, nv_EvaluateNCBTestExpression);
 SETCGLOB(0x00448020, nv_ExecuteNCBSetExpression);
 SETCGLOB(0x004622F0, nv_DrawPStringCentered);
 SETCGLOB(0x00469CA0, nv_KeyCheck);
@@ -53,7 +55,7 @@ SETCGLOB(0x004976B0, nv_ShowAlert);
 SETCGLOB(0x00497900, nv_ShowPrompt);
 SETCGLOB(0x004B45E0, nv_InitializeMonitor);
 SETCGLOB(0x004B6920, nv_SetFontSize);
-SETCGLOB(0x004B8CA0, nv_loadStringFromList);
+SETCGLOB(0x004B8CA0, nv_LoadStringFromList);
 SETCGLOB(0x004B8D50, nv_ShiftRect);
 SETCGLOB(0x004B9070, nv_DrawPict);
 SETCGLOB(0x004BC760, nv_DrawText);
@@ -66,7 +68,9 @@ SETCGLOB(0x004D9680, nv_ConvertMacPathToWin);
 SETCGLOB(0x004ECBD0, nv_SetupScreen);
 SETCGLOB(0x004F0EB0, nv_WriteLogFormat);
 SETCGLOB(0x004F1080, nv_FlushLog);
+SETCGLOB(0x004FC1C0, nv_CStringFromPString);
 SETCGLOB(0x004D2440, nv_Wndproc);
+SETCGLOB(0x004D9150, nv_FileExists);
 
 // imports
 

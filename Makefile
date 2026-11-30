@@ -10,7 +10,7 @@ NFLAGS     ?= -Iinc -f elf
 CFLAGS     ?= -Iinc -O2 -march=pentium4 -Wall -masm=intel
 CXXFLAGS   ?= -Iinc -O2 -march=pentium4 -Wall -masm=intel
 
-LIBS        = -lgdi32 -lgdiplus -lcnc_ddraw
+LIBS        = -lgdi32 -lgdiplus -lcnc_ddraw -lwinmm
 
 OBJS        = res/res.o \
 			  sym.o \
@@ -35,6 +35,7 @@ OBJS        = res/res.o \
 			  src/odd-width-fix.o \
 			  src/paths.o \
 			  src/ppat-decoder.o \
+			  src/quicktime.o \
 			  src/scale-dlog.o \
 			  src/scale-grid.o \
 			  src/scale-status-bar.o \

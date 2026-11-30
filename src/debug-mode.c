@@ -42,7 +42,7 @@ int CheckDebugKeys(short scanCode) {
             unsigned char len = g_nv_promptResult[0];
             if (ok && len) {
                 g_nv_promptResult[len + 1] = '\0';
-                bool pass = nv_EvaluteNCBTestExpression(&g_nv_promptResult[1]);
+                bool pass = nv_EvaluateNCBTestExpression(&g_nv_promptResult[1]);
                 nv_ShowAlert(pass ? "\x04" "True" : "\x05" "False");
             }
         } else if (nv_KeyCheck(0x0B)) {
