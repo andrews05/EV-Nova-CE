@@ -10,7 +10,7 @@ NFLAGS     ?= -Iinc -f elf
 CFLAGS     ?= -Iinc -O2 -march=pentium4 -Wall -masm=intel
 CXXFLAGS   ?= -Iinc -O2 -march=pentium4 -Wall -masm=intel
 
-LIBS        = -lgdi32 -lgdiplus -lcnc_ddraw -lmfplay -lmfplat
+LIBS        = -lgdi32 -lgdiplus -lcnc_ddraw -lmfplay -lmfplat -lole32 -lshlwapi
 
 OBJS        = res/res.o \
 			  sym.o \
