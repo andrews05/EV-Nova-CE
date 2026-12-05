@@ -38,6 +38,7 @@ OBJS        = res/res.o \
 			  src/scale-dlog.o \
 			  src/scale-grid.o \
 			  src/scale-status-bar.o \
+			  src/shipmovie.o \
 			  src/stat-display-fix.o \
 			  src/strings.o \
 			  src/version.o \

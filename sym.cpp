@@ -26,6 +26,7 @@ SETCGLOB(0x007D4C0E, g_nv_promptResult);
 SETCGLOB(0x007D4D0E, g_nv_gridThumbBounds);
 SETCGLOB(0x007D510E, g_nv_gridCellBounds);
 SETCGLOB(0x007D51AE, g_nv_gridCellImageBounds);
+SETCGLOB(0x007D5250, g_nv_shipyardMovie);
 SETCGLOB(0x007D8298, g_nv_buttonCanvas);
 SETCGLOB(0x007DCF94, g_nv_mapDialog);
 SETCGLOB(0x00864F40, g_nv_activeDialog);
@@ -51,6 +52,7 @@ SETCGLOB(0x0046f500, nv_LoadFilesInFolder);
 SETCGLOB(0x0046f690, nv_CountFilesInFolder);
 SETCGLOB(0x004976B0, nv_ShowAlert);
 SETCGLOB(0x00497900, nv_ShowPrompt);
+SETCGLOB(0x0049D7C0, nv_PlayShipyardMovie);
 SETCGLOB(0x004B45E0, nv_InitializeMonitor);
 SETCGLOB(0x004B6920, nv_SetFontSize);
 SETCGLOB(0x004B8CA0, nv_loadStringFromList);
@@ -63,9 +65,11 @@ SETCGLOB(0x004CFD30, nv_GetDialogBounds);
 SETCGLOB(0x004D86D0, nv_Alloc);
 SETCGLOB(0x004D87D0, nv_Free);
 SETCGLOB(0x004D9680, nv_ConvertMacPathToWin);
+SETCGLOB(0x004D9E70, qt_DoMovie);
 SETCGLOB(0x004ECBD0, nv_SetupScreen);
 SETCGLOB(0x004F0EB0, nv_WriteLogFormat);
 SETCGLOB(0x004F1080, nv_FlushLog);
+SETCGLOB(0x004FC2B0, qt_InitMovie);
 SETCGLOB(0x004D2440, nv_Wndproc);
 
 // imports

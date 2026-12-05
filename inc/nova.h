@@ -94,6 +94,7 @@ extern int g_nv_argc;
 extern LPSTR *g_nv_argv;
 extern void *g_nv_debugLog;
 extern void *g_nv_beep1;
+extern void *g_nv_shipyardMovie;
 extern int g_nv_screenWidth;
 extern int g_nv_screenHeight;
 extern HWND g_nv_hwnd;
@@ -151,6 +152,9 @@ void nv_ConvertMacPathToWin(char *winPath, char *macPath);
 int nv_LoadFilesInFolder(char *folderPath, char *extension, bool log);
 int nv_CountFilesInFolder(char *folderPath, char *extension, bool log);
 void nv_loadStringFromList(char *out, int listID, int entry);
+void nv_PlayShipyardMovie(char *name, void *dialog, QDRect *rect);
+void qt_InitMovie(void *p1, int p2, QDRect *p3, int p4, int p5, int p6, int p7, int p8);
+void qt_DoMovie(void *movie, int p2);
 LRESULT CALLBACK nv_Wndproc(HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM lParam);
 
 #ifdef __cplusplus
