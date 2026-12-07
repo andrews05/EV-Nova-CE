@@ -73,6 +73,14 @@ typedef struct NVDialog {
     NVCanvas canvas;
     QDRect bounds;
     QDRect boundsZeroed;
+    int unknown1;
+    int unknown2;
+    int unknown3;
+    int unknown4;
+    void *unknown5;
+    void *unknown6;
+    void *unknown7;
+    int dirty;
     // Incomplete...
 } NVDialog;
 
@@ -153,6 +161,7 @@ int nv_LoadFilesInFolder(char *folderPath, char *extension, bool log);
 int nv_CountFilesInFolder(char *folderPath, char *extension, bool log);
 void nv_loadStringFromList(char *out, int listID, int entry);
 void nv_PlayShipyardMovie(char *name, void *dialog, QDRect *rect);
+int nv_GetTicks();
 void qt_InitMovie(void *p1, int p2, QDRect *p3, int p4, int p5, int p6, int p7, int p8);
 void qt_DoMovie(void *movie, int p2);
 LRESULT CALLBACK nv_Wndproc(HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM lParam);
