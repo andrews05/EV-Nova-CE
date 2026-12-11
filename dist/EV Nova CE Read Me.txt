@@ -1,4 +1,4 @@
-EV Nova Community Edition r4
+EV Nova Community Edition r5
 
 
 Patch Notes
@@ -23,7 +23,13 @@ Patch Notes
 • Odd width resolutions are now supported.
 • Dialogs are no longer forced to even dimensions.
 • Mission title in the BBS no longer renders poorly when running in Wine.
-• Particle cap has been increased from 1,024 to 100,000.
+• Ship speeds stats are no longer slightly off in the player info and shipyard info.
+• Ship free mass is now calculated correctly in the shipyard info when weapons share ammo.
+• Some graphical limits have been increased:
+    - Max particles:  1,024 => 100,000
+    - Max shots:        128 => 512
+    - Max explosions:    32 => 120
+    - Max smoke trails:  64 => 120
 • Additional keyboard shortcuts from Mac Nova 1.1 have been added:
     - Spacebar to open (and close) ship info in the shipyard
     - B to show/hide borders in the map
@@ -34,6 +40,9 @@ Patch Notes
 • Hyperspace Effects preference is now visible and will disable the white flash when turned off.
 • Pilot files are no longer encrypted.
 • Game icon has been replaced with the higher-quality version from Mac Nova.
+• The maximum memory for data files has been increased from 1GB to 2GB.
+• The intro music now respects the filename set in STR# 130, which can be overriden by plug-ins.
+• Shipyard movies now play correctly without crashing the game.
 • Debug mode can be enabled by pressing Alt+Home (see details below).
 
 * Note: wine users should install gdiplus from winetricks for best results.

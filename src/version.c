@@ -5,7 +5,7 @@
 // Display version in corner of main menu
 
 
-char version[] = "EV Nova Community Edition r4";
+char version[] = "EV Nova Community Edition r5";
 
 CALL(0x004884BC, _drawBackground);
 void drawBackground(NVBitmap *bitmap, QDRect *frame) {

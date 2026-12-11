@@ -11,6 +11,8 @@ How to install
 4. Open the ddraw.ini file and adjust any settings as desired.
 5. Play the game!
 
+Note: If you are playing EV Nova via Wine, it is recommended to install gdiplus from Winetricks for best results.
+
 Authors
 -------
  - andrews05
